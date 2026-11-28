@@ -440,6 +440,9 @@ body {
   background-color: var(--bg-card);
   border: 1px solid var(--border-color);
   border-radius: 7px;
+  overflow-y: auto;
+  white-space: nowrap;
+  max-width: 80vw;
 
   padding: 15px;
 
@@ -460,6 +463,7 @@ body {
 }
 
 .capital-aportado strong {
+  margin-left: 1rem;
   font-size: 1rem;
 }
 
@@ -469,7 +473,7 @@ body {
   background-color: var(--bg-card);
   border: 1px dashed var(--border-color);
   border-radius: 7px;
-
+  max-width: 80vw;
   padding: 20px;
   height: 100%;
 }
