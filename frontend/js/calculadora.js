@@ -48,12 +48,18 @@ btnCalcular.addEventListener("click", function () {
       capitalInicial * (1 + taxaMensal) ** tempoMes +
       mensalidade * (((1 + taxaMensal) ** tempoMes - 1) / taxaMensal);
 
-    total.textContent = `R$ ${montante.toFixed(2)}`;
+    montante = new Intl.NumberFormat("pt-BR", {
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2,
+    }).format(montante);
+
+    total.textContent = `R$ ${montante}`;
 
     let montanteMes = capitalInicial;
 
     for (let i = 1; i <= tempoMes; i++) {
       let jurosMes = montanteMes * taxaMensal;
+      
 
       montanteMes =
         capitalInicial * (1 + taxaMensal) ** i +
@@ -61,19 +67,34 @@ btnCalcular.addEventListener("click", function () {
 
       let jurosTotal = montanteMes - capitalInicial - mensalidade * i;
 
+      let jurosMesFormatado = new Intl.NumberFormat("pt-BR", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2,
+      }).format(jurosMes);
+
+      let jurosTotalFormatado = new Intl.NumberFormat("pt-BR", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2,
+      }).format(jurosTotal);
+
+      let montanteMesFormatado = new Intl.NumberFormat("pt-BR", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2,
+      }).format(montanteMes);
+
       const linha = document.createElement("tr");
 
       const celulaMes = document.createElement("td");
       celulaMes.textContent = i;
 
       const celulaJuros = document.createElement("td");
-      celulaJuros.textContent = jurosMes.toFixed(2);
+      celulaJuros.textContent = jurosMesFormatado;
 
       const celulaJurosTotal = document.createElement("td");
-      celulaJurosTotal.textContent = jurosTotal.toFixed(2);
+      celulaJurosTotal.textContent = jurosTotalFormatado;
 
       const celulaMontanteMes = document.createElement("td");
-      celulaMontanteMes.textContent = montanteMes.toFixed(2);
+      celulaMontanteMes.textContent = montanteMesFormatado;
 
       linha.appendChild(celulaMes);
       linha.appendChild(celulaJuros);
@@ -83,7 +104,7 @@ btnCalcular.addEventListener("click", function () {
       tabela.appendChild(linha);
 
       if (i % 12 === 0) {
-        acumulado.push(Number(montanteMes.toFixed(2)));
+        acumulado.push(Number(montanteMes));
       }
     }
 
@@ -141,7 +162,7 @@ btnCalcular.addEventListener("click", function () {
           },
         });
 
-        total.textContent = `R$ ${montante.toFixed(2)}, R$ ${acumuladoComparar[acumuladoComparar.length - 1]}`;
+        total.textContent = `R$ ${montante}, R$ ${acumuladoComparar[acumuladoComparar.length - 1]}`;
       }
     } else {
       if (graficoAtual !== null) {
@@ -271,19 +292,34 @@ btnComparar.addEventListener("click", function () {
       let jurosTotal =
         montanteMes - capitalInicialComparar - mensalidadeComparar * i;
 
+        let jurosMesFormatado = new Intl.NumberFormat("pt-BR", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2,
+      }).format(jurosMes);
+
+      let jurosTotalFormatado = new Intl.NumberFormat("pt-BR", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2,
+      }).format(jurosTotal);
+
+      let montanteMesFormatado = new Intl.NumberFormat("pt-BR", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2,
+      }).format(montanteMes);
+
       const linha = document.createElement("tr");
 
       const celulaMes = document.createElement("td");
       celulaMes.textContent = i;
 
       const celulaJuros = document.createElement("td");
-      celulaJuros.textContent = jurosMes.toFixed(2);
+      celulaJuros.textContent = jurosMesFormatado;
 
       const celulaJurosTotal = document.createElement("td");
-      celulaJurosTotal.textContent = jurosTotal.toFixed(2);
+      celulaJurosTotal.textContent = jurosTotalFormatado;
 
       const celulaMontanteMes = document.createElement("td");
-      celulaMontanteMes.textContent = montanteMes.toFixed(2);
+      celulaMontanteMes.textContent = montanteMesFormatado;
 
       linha.appendChild(celulaMes);
       linha.appendChild(celulaJuros);
@@ -294,7 +330,7 @@ btnComparar.addEventListener("click", function () {
 
       if (i % 12 === 0) {
         // acumuladoComparar.push(Number(acumulado[(i/12) - 1]))
-        acumuladoComparar.push(Number(montanteMes.toFixed(2)));
+        acumuladoComparar.push(Number(montanteMesFormatado));
       }
     }
 
@@ -321,7 +357,7 @@ btnComparar.addEventListener("click", function () {
       }
     }
 
-    total.textContent = `R$ ${montante.toFixed(2)}, R$ ${acumuladoComparar[acumuladoComparar.length - 1]}`;
+    total.textContent = `R$ ${montante}, R$ ${acumuladoComparar[acumuladoComparar.length - 1]}`;
 
     graficoAtual = new Chart(ctx, {
       type: "bar", // No tipo 'bar', as barras de cada array aparecem lado a lado em cada ano
