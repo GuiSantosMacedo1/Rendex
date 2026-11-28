@@ -104,6 +104,16 @@ btnCalcular.addEventListener("click", function () {
         graficoAtual.destroy();
         form.reset();
 
+        if (acumulado.length >= acumuladoComparar.length) {
+          for (i = 0; i < acumulado.length; i++) {
+            anos.push(`Ano ${i + 1}`);
+          }
+        } else {
+          for (i = 0; i < acumuladoComparar.length; i++) {
+            anos.push(`Ano ${i + 1}`);
+          }
+        }
+
         aviso.textContent = "";
 
         graficoAtual = new Chart(ctx, {
@@ -168,7 +178,6 @@ let mensalidadeComparar = "";
 const btnExcluir = document.createElement("button");
 let div = document.querySelector(".tabela-container2");
 
-
 btnComparar.addEventListener("click", function () {
   capitalInicialComparar = document.getElementById("capitalInicial").value;
   taxaBrutaComparar = document.getElementById("taxa").value;
@@ -200,7 +209,6 @@ btnComparar.addEventListener("click", function () {
     form.reset();
 
     const sectionTabelas = document.getElementById("tabela-section");
-
 
     if (!div) {
       // 2. Se NÃO existe (primeiro clique), cria a div e adiciona na section
@@ -344,41 +352,39 @@ btnComparar.addEventListener("click", function () {
     btnExcluir.className = "btn-excluir";
     btnExcluir.textContent = "Excluir segunda tabela";
     form.appendChild(btnExcluir);
-    
   }
 });
 
 btnExcluir.addEventListener("click", function () {
-    div.remove();
+  div.remove();
 
-        graficoAtual.destroy();
+  graficoAtual.destroy();
 
-const anos = []
-for(i = 0 ; i < acumulado.length; i++){
-  anos.push(`Anos ${i + 1}`)
-}
+  const anos = [];
+  for (i = 0; i < acumulado.length; i++) {
+    anos.push(`Anos ${i + 1}`);
+  }
 
-    total.textContent = `R$ ${acumulado[acumulado.length - 1]}`;
+  total.textContent = `R$ ${acumulado[acumulado.length - 1]}`;
 
-
-    graficoAtual = new Chart(ctx, {
-        type: "bar",
-        data: {
-          labels: anos,
-          datasets: [
-            {
-              label: "Montante",
-              data: acumulado,
-              borderWidth: 1,
-              backgroundColor: "#22345D",
-            },
-          ],
+  graficoAtual = new Chart(ctx, {
+    type: "bar",
+    data: {
+      labels: anos,
+      datasets: [
+        {
+          label: "Montante",
+          data: acumulado,
+          borderWidth: 1,
+          backgroundColor: "#22345D",
         },
-        options: {
-          responsive: true,
-          maintainAspectRatio: false,
-        },
-      });
-      compararOn = false;
-    btnExcluir.remove();
+      ],
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+    },
   });
+  compararOn = false;
+  btnExcluir.remove();
+});
