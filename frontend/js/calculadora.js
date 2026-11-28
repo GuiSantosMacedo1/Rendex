@@ -329,8 +329,7 @@ btnComparar.addEventListener("click", function () {
       tbody.appendChild(linha);
 
       if (i % 12 === 0) {
-        // acumuladoComparar.push(Number(acumulado[(i/12) - 1]))
-        acumuladoComparar.push(Number(montanteMesFormatado));
+        acumuladoComparar.push(montanteMesFormatado);
       }
     }
 
@@ -341,11 +340,6 @@ btnComparar.addEventListener("click", function () {
     sectionTabelas.appendChild(div);
 
     const anos = [];
-
-    // for (i = 0 ; i < acumuladoComparar.length/2; i++){
-    //   anos.push(`Acumulado no ivestimento 1 no ano ${i + 1}`);
-    //   anos.push(`Acumulado no ivestimento 2 no ano ${i + 1}`);
-    // }
 
     if (acumulado.length >= acumuladoComparar.length) {
       for (i = 0; i < acumulado.length; i++) {
