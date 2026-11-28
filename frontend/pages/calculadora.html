@@ -5,11 +5,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="../css/style-calculadora.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-    rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+
   <title>Rendex | Calculadora</title>
 </head>
 
@@ -17,21 +16,33 @@
 
   <header class="header">
     <h1 class="logo">Rende<span>x</span></h1>
-
     <nav>
+      <span class="material-symbols-outlined" id="menu-barras" role="button" tabindex="0" aria-label="Abrir menu"
+        aria-expanded="false">
+        menu
+      </span>
       <ul class="nav-links">
         <li><a href="/index.html">Início</a></li>
         <li><a href="/frontend/pages/dashboard.html">Dashboard</a></li>
         <li><a href="#">Trilha de Aprendizado</a></li>
-        <li><a href="#" class="active">Calculadora</a></li>
+        <li><a href="/frontend/pages/calculadora.html" class="active">Calculadora</a></li>
         <li><a href="/frontend/pages/pagina-de-noticia.html">Radar de Notícias</a></li>
         <li><a href="/frontend/pages/como-sair-das-dividas.html">Sair das Dívidas</a></li>
-        <li><a href="/frontend/pages/cadastro.html"><svg width="24" height="24" fill="none"
-              xmlns="http://www.w3.org/2000/svg">
-              <path fill-rule="evenodd" clip-rule="evenodd"
-                d="M6.5 7.5c0 3.035 2.465 5.5 5.5 5.5s5.5-2.465 5.5-5.5S15.035 2 12 2a5.503 5.503 0 0 0-5.5 5.5Zm1.5 0c0-2.205 1.795-4 4-4s4 1.795 4 4-1.795 4-4 4-4-1.795-4-4Zm10.57 10.91 1.015 3.785 1.45-.39-1.015-3.785a4.762 4.762 0 0 0-4.59-3.52H8.57a4.752 4.752 0 0 0-4.59 3.52l-1.015 3.785 1.45.39L5.43 18.41A3.253 3.253 0 0 1 8.57 16h6.86c1.47 0 2.76.99 3.14 2.41Z"
-                fill="currentColor" />
-            </svg></a></li>
+        <li class="user-menu">
+          <details>
+            <summary aria-label="Abrir menu de Login e Cadastro">
+              <svg width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M6.5 7.5c0 3.035 2.465 5.5 5.5 5.5s5.5-2.465 5.5-5.5S15.035 2 12 2a5.503 5.503 0 0 0-5.5 5.5Zm1.5 0c0-2.205 1.795-4 4-4s4 1.795 4 4-1.795 4-4 4-4-1.795-4-4Zm10.57 10.91 1.015 3.785 1.45-.39-1.015-3.785a4.762 4.762 0 0 0-4.59-3.52H8.57a4.752 4.752 0 0 0-4.59 3.52l-1.015 3.785 1.45.39L5.43 18.41A3.253 3.253 0 0 1 8.57 16h6.86c1.47 0 2.76.99 3.14 2.41Z"
+                  fill="currentColor" />
+              </svg>
+            </summary>
+            <div class="user-menu-options">
+              <a href="/frontend/pages/login.html">Login</a>
+              <a href="/frontend/pages/cadastro.html">Cadastro</a>
+            </div>
+          </details>
+        </li>
       </ul>
     </nav>
   </header>
@@ -76,8 +87,8 @@
           <input type="number" id="mensalidade" placeholder="150">
         </div>
 
-        <button type="submit" class="btn-calcular">Calcular</button>
-        <button type="button" class="btn-comparar">Comparar</button>
+        <button type="button" class="btn-calcular" id="calcular">Calcular</button>
+        <button type="button" class="btn-comparar" id="comparar">Comparar</button>
 
       </form>
 
@@ -85,8 +96,8 @@
       <div class="resultados">
 
         <div class="capital-aportado">
-          <p>Total de capital aportado no período</p>
-          <strong>R$ 8.200,00</strong>
+          <p><strong>Montante: </strong></p>
+          <strong id="montante">R$ 0</strong>
         </div>
 
         <div class="grafico-card">
@@ -94,11 +105,7 @@
           <h3>Gráfico</h3>
 
           <div class="grafico-container">
-            <div class="barra" style="height: 25%;"></div>
-            <div class="barra" style="height: 40%;"></div>
-            <div class="barra" style="height: 55%;"></div>
-            <div class="barra" style="height: 70%;"></div>
-            <div class="barra" style="height: 90%;"></div>
+            <canvas id="myChart"></canvas>
           </div>
 
         </div>
@@ -108,12 +115,11 @@
     </section>
 
     <!-- Tabela -->
-    <section class="tabela-section">
-
-      <h3>Tabela - Investimento 1</h3>
+    <section class="tabela-section" id="tabela-section">
 
       <div class="tabela-container">
 
+        <h3>Investimento 1</h3>
         <table>
           <thead>
             <tr>
@@ -124,43 +130,8 @@
             </tr>
           </thead>
 
-          <tbody>
-            <tr>
-              <td></td>
-              <td></td>
-              <td></td>
-              <td></td>
-            </tr>
-            <tr>
-              <td></td>
-              <td></td>
-              <td></td>
-              <td></td>
-            </tr>
-            <tr>
-              <td></td>
-              <td></td>
-              <td></td>
-              <td></td>
-            </tr>
-            <tr>
-              <td></td>
-              <td></td>
-              <td></td>
-              <td></td>
-            </tr>
-            <tr>
-              <td></td>
-              <td></td>
-              <td></td>
-              <td></td>
-            </tr>
-            <tr>
-              <td></td>
-              <td></td>
-              <td></td>
-              <td></td>
-            </tr>
+          <tbody id="tabela">
+
           </tbody>
         </table>
 
@@ -172,16 +143,19 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <div class="footer-links">
-      <a href="#">Linktree</a>
-      <a href="#">Github</a>
-      <a href="#">Patrocinadores</a>
-    </div>
+    <nav aria-label="Links do rodapé">
+      <ul class="footer-links">
+        <li><a href="#">Linktree</a></li>
+        <li><a href="#">Github</a></li>
+        <li><a href="#">Patrocinadores</a></li>
+      </ul>
+    </nav>
 
-    <p>© 2026 Todos os direitos reservados</p>
+    <p>&copy; 2026 Todos os direitos reservados</p>
   </footer>
 
-  <script src="calculadora.js"></script>
+  <script src="../js/calculadora.js"></script>
+  <script src="/frontend/js/menu.js"></script>
 
 </body>
 
