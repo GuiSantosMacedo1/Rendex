@@ -503,11 +503,11 @@ button {
 .add-gastos {
   background-color: transparent;
   color: var(--header-texto);
-  border: 2px solid var(--header-verde);
+  border: 2px solid var(--header-laranja);
 }
 
 .add-gastos:hover {
-  background-color: #18b878;
+  background-color: var(--header-laranja);
   transform: translateY(-2px);
 }
 
