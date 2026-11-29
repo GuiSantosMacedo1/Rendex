@@ -273,10 +273,20 @@ main {
   display: grid;
   grid-template-columns: 32.25rem minmax(0, 1fr);
   gap: 16px;
-  align-items: start;
+  align-items: stretch;
 }
 
 /* CARTÕES */
+
+.resultados {
+  display: flex;
+}
+
+.resultados>.card {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
 
 .card {
   background-color: var(--bg-card);
@@ -285,7 +295,6 @@ main {
   padding: 24px;
   min-width: 0;
   margin: 0 auto;
-  top: 10rem;
 
   &::backdrop {
     background-color: rgba(0, 0, 0, .8);
@@ -397,6 +406,11 @@ textarea {
   resize: vertical;
   min-height: 80px;
   margin-top: 20px
+}
+
+.resultados #resposta-ia {
+  flex: 1;
+  height: auto;
 }
 
 input:focus {
@@ -582,6 +596,10 @@ button:disabled {
 
   .nav-links {
     display: none;
+  }
+
+  textarea {
+    min-height: 15rem;
   }
 }
 
