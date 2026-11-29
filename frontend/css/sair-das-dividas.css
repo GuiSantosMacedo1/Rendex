@@ -295,7 +295,7 @@ body {
 
   main {
     width: 100%;
-    margin-top: 4rem;
+    /* margin-top: 4rem; */
     padding: 2rem;
   }
 
@@ -631,7 +631,7 @@ article p::before {
   }
 
   main {
-    padding: 8rem;
+    padding: 4rem;
     width: 80%;
     display: flex;
     margin: auto;
