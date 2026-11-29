@@ -36,10 +36,13 @@ function ganhosDetalhoados() {
 
 async function gerarSituacao() {
   const campoDescricao = document.getElementById("resposta-ia");
+  const campoPergunta = document.getElementById("pergunta-ia");
   const resultadoDespesas = calcularDespesas();
   const detalheDespesas = gastosDetalhados();
   const resultadoRenda = ganhosDetalhoados().reduce((total, ganho) => total + ganho.valor, 0);
   const errorMessage = document.querySelector(".error-message");
+  const btnAnaliseIA = document.getElementById("btn-analise-ia");
+  const btnMinhaSituacao = document.getElementById("btn-minha-situacao");
 
   if (!campoDescricao || !Number.isFinite(resultadoRenda) || resultadoRenda < 0) {
     if (errorMessage) {
@@ -47,8 +50,12 @@ async function gerarSituacao() {
     }
     return;
   }
-  campoDescricao.value = "";
+  campoDescricao.textContent = "A IA está analisando sua situação, aguarde...";
   campoDescricao.disabled = true;
+  btnAnaliseIA.disabled = true;
+  btnMinhaSituacao.disabled = true;
+  campoPergunta.disabled = true;
+  errorMessage.textContent = "";
 
   try {
     const resposta = await fetch("http://localhost:3000/api/ia/gerar-descricao", {
@@ -78,6 +85,9 @@ async function gerarSituacao() {
     errorMessage.textContent = "Não foi possível conectar ao serviço de IA. Tente novamente mais tarde.";
   } finally {
     campoDescricao.disabled = false;
+    btnAnaliseIA.disabled = false;
+    btnMinhaSituacao.disabled = false;
+    campoPergunta.disabled = false;
   }
 }
 
