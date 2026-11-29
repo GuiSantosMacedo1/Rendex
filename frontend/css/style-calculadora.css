@@ -463,8 +463,11 @@ body {
 }
 
 .capital-aportado strong {
-  margin-left: 1rem;
   font-size: 1rem;
+}
+
+.capital-aportado strong:last-child{
+  margin-left: 1rem;
 }
 
 /* GRÁFICO */
