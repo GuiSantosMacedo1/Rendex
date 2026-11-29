@@ -173,7 +173,8 @@ img {
 }
 
 .btn.green:hover {
-  filter: brightness(1.08);
+  background-color: #081426;
+  color: var(--green);
 }
 
 .btn.green-outline {
@@ -461,6 +462,11 @@ img {
   font-size: 12px;
   font-weight: 800;
   cursor: pointer;
+}
+
+.small-btn:hover{
+  background-color: var(--orange);
+  color: var(--text);
 }
 
 .finance-group {
