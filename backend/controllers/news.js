@@ -1,4 +1,4 @@
-const newsDataApi = "pub_f96377fcf3de4fe7b50b0ff3457194c0"; // <-- Certifique-se de colocar sua chave real
+const newsDataApi = process.env.NEWS_DATA_API; // <-- Certifique-se de colocar sua chave real
 
 async function getNews(request, response) {
   if (!newsDataApi || newsDataApi === "SUA_CHAVE_AQUI") {
