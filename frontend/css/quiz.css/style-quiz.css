@@ -4,7 +4,7 @@
     --bg-card-hover: #2d4169;
 
     --primary-green: #1FD18B;
-    --secundary-red: #FF6A4D;
+    --secundary-red: #ff5a3c;
 
     --dark: #070d18;
     --text-white: #ffffff;
@@ -18,7 +18,6 @@
     --header-texto: #f1f5f9;
     --header-muted: #8b97b3;
     --header-verde: #22d494;
-    --header-laranja: #ff5a3c;
     --container: 1152px;
     --gutter: 24px;
 
@@ -64,7 +63,7 @@ body {
 }
 
 .logo span {
-  color: var(--header-laranja);
+  color: var(--secundary-red);
 }
 
 .nav-links {
