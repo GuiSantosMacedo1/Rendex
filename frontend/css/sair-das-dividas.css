@@ -1,6 +1,31 @@
 @import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap");
 
 :root {
+  
+    --bg-header: #0A1120;
+    --bg-hero: #0A1120;
+    --bg-card: #131D33;
+    --bg-button: #1FD18B;
+  
+    --h2-color: #E9EEFC;
+    --p-color: #8B9AC0;
+    --button-text-color: #06251A;
+    --text-danger-color: #FF6A4D;
+  
+    --border-color: #26365A;
+    --graph-color: #24385F;
+  
+    --fonte: Nunito, "sans-serif";
+  
+    /* Cabeçalho (igual ao index) */
+    --header-bg: rgba(13, 21, 38, 0.92);
+    --header-borda: #1f2b4a;
+    --header-texto: #f1f5f9;
+    --header-muted: #8b97b3;
+    --header-verde: #22d494;
+    --header-laranja: #ff5a3c;
+    --container: 1152px;
+    --gutter: 24px;
   --bg-page: #0A1120;
   --bg-navbar: #0b111c;
   --bg-card: #131D33;
@@ -99,13 +124,26 @@ body {
   color: #04130d;
 }
 
-#menu-barras {
-  display: none;
-  cursor: pointer;
-  font-size: 28px;
-  user-select: none;
-  color: var(--header-texto);
+@media (max-width: 1024px) {
+  .nav-links a {
+    padding: 7px 10px;
+  }
 }
+
+@media (max-width: 768px) {
+  :root {
+    --gutter: 16px;
+  }
+
+  .header {
+    height: 52px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+}
+
 
 .user-menu {
   position: relative;
@@ -179,6 +217,20 @@ body {
   }
 }
 
+#menu-barras {
+  display: none;
+  cursor: pointer;
+  font-size: 28px;
+  user-select: none;
+  color: var(--header-texto);
+}
+
+@media (min-width: 769px) {
+  #menu-barras {
+    display: none;
+  }
+}
+
 @media (max-width: 768px) {
   :root {
     --gutter: 16px;
@@ -210,7 +262,7 @@ body {
     flex-direction: column;
     align-items: stretch;
     gap: 4px;
-    background-color: var(--fundo);
+    background-color: var(--bg-header);
     border-bottom: 1px solid var(--header-borda);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
   }
@@ -238,6 +290,8 @@ body {
       padding-left: 10px;
     }
   }
+}
+
 
   main {
     width: 100%;
@@ -303,7 +357,7 @@ body {
     background-color: var(--header-verde);
     color: var(--text-primary);
   }
-}
+
 
 /* TÍTULOS */
 
