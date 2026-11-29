@@ -355,6 +355,7 @@ form {
   font-size: 14px;
   font-weight: 700;
   transition: 0.2s;
+  text-decoration: none;
 }
 
 .footer-content a:hover {
