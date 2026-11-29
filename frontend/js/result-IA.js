@@ -39,9 +39,12 @@ async function gerarSituacao() {
   const resultadoDespesas = calcularDespesas();
   const detalheDespesas = gastosDetalhados();
   const resultadoRenda = ganhosDetalhoados().reduce((total, ganho) => total + ganho.valor, 0);
+  const errorMessage = document.querySelector(".error-message");
 
   if (!campoDescricao || !Number.isFinite(resultadoRenda) || resultadoRenda < 0) {
-    console.error("Preencha os campos de renda e despesas antes de gerar a descrição.");
+    if (errorMessage) {
+      errorMessage.textContent = "Preencha os campos de renda e despesas antes de gerar a descrição.";
+    }
     return;
   }
   campoDescricao.value = "";
@@ -63,7 +66,7 @@ async function gerarSituacao() {
     const dados = await resposta.json();
 
     if (!resposta.ok) {
-      console.error(dados.mensagem || `Erro ${resposta.status} — não foi possível gerar a descrição.`);
+      errorMessage.textContent = dados.mensagem || "Erro ao gerar a descrição. Tente novamente mais tarde.";
       return;
     }
 
@@ -72,6 +75,7 @@ async function gerarSituacao() {
   } catch (erro) {
     console.error(erro);
     console.error("Não foi possível conectar ao serviço de IA.");
+    errorMessage.textContent = "Não foi possível conectar ao serviço de IA. Tente novamente mais tarde.";
   } finally {
     campoDescricao.disabled = false;
   }
@@ -79,5 +83,9 @@ async function gerarSituacao() {
 
 document.getElementById("form-financeiro").addEventListener("submit", (event) => {
   event.preventDefault();
+  gerarSituacao();
+});
+
+document.getElementById("btn-analise-ia").addEventListener("click", () => {
   gerarSituacao();
 });

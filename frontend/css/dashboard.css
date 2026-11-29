@@ -549,6 +549,12 @@ button:disabled {
   gap: 8px;
 }
 
+.error-message {
+  color: var(--header-laranja);
+  font-size: 12px;
+  margin-top: 4px;
+}
+
 /* RESPONSIVIDADE */
 @media (max-width: 1024px) {
   .nav-links a {
