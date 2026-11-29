@@ -457,32 +457,6 @@
     </div>
   </footer>
 
-  <!-- MENU HAMBÚRGUER: ARQUIVO ÚNICO -->
-  <script src="frontend/js/menu.js"></script>
-
-  <!-- DESTAQUE DA SEÇÃO ATUAL NO MENU -->
-  <script>
-    const secoes = document.querySelectorAll("main section[id]");
-    const linksMenu = document.querySelectorAll(".nav-links a");
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            linksMenu.forEach((link) => {
-              link.classList.toggle(
-                "active",
-                link.getAttribute("href") === "#" + entry.target.id,
-              );
-            });
-          }
-        });
-      },
-      { rootMargin: "-25% 0px -65% 0px" },
-    );
-
-    secoes.forEach((secao) => observer.observe(secao));
-  </script>
 
   <!-- INTEGRAÇÃO DO RADAR DE NOTÍCIAS -->
   <script>
