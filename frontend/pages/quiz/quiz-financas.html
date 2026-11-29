@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,29 +9,45 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../../css/quiz.css/style-quiz.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+
 </head>
+
 <body data-modulo="1">
 
-   <header class="header">
-    <h1 class="logo">Rende<span>x</span></h1>
-
-    <nav>
-      <ul class="nav-links">
-        <li><a href="../../../index.html">Início</a></li>
-        <li><a href="/frontend/pages/dashboard.html">Dashboard</a></li>
-        <li><a href="#" class="active">Trilha de Aprendizado</a></li>
-        <li><a href="/frontend/pages/calculadora.html">Calculadora</a></li>
-        <li><a href="/frontend/pages/pagina-de-noticia.html">Radar de Notícias</a></li>
-        <li><a href="/frontend/pages/como-sair-das-dividas.html">Sair das Dívidas</a></li>
-        <li><a href="/frontend/pages/cadastro.html"><svg width="24" height="24" fill="none"
-              xmlns="http://www.w3.org/2000/svg">
-              <path fill-rule="evenodd" clip-rule="evenodd"
-                d="M6.5 7.5c0 3.035 2.465 5.5 5.5 5.5s5.5-2.465 5.5-5.5S15.035 2 12 2a5.503 5.503 0 0 0-5.5 5.5Zm1.5 0c0-2.205 1.795-4 4-4s4 1.795 4 4-1.795 4-4 4-4-1.795-4-4Zm10.57 10.91 1.015 3.785 1.45-.39-1.015-3.785a4.762 4.762 0 0 0-4.59-3.52H8.57a4.752 4.752 0 0 0-4.59 3.52l-1.015 3.785 1.45.39L5.43 18.41A3.253 3.253 0 0 1 8.57 16h6.86c1.47 0 2.76.99 3.14 2.41Z"
-                fill="currentColor" />
-            </svg></a></li>
-      </ul>
-    </nav>
-  </header>
+    <header class="header">
+        <h1 class="logo">Rende<span>x</span></h1>
+        <nav>
+            <span class="material-symbols-outlined" id="menu-barras" role="button" tabindex="0" aria-label="Abrir menu"
+                aria-expanded="false">
+                menu
+            </span>
+            <ul class="nav-links">
+                <li><a href="/index.html">Início</a></li>
+                <li><a href="/frontend/pages/dashboard.html">Dashboard</a></li>
+                <li><a href="/frontend/pages/quiz/trilha.html" class="active">Trilha de Aprendizado</a></li>
+                <li><a href="/frontend/pages/calculadora.html">Calculadora</a></li>
+                <li><a href="/frontend/pages/pagina-de-noticia.html">Radar de Notícias</a></li>
+                <li><a href="/frontend/pages/como-sair-das-dividas.html">Sair das Dívidas</a></li>
+                <li class="user-menu">
+                    <details>
+                        <summary aria-label="Abrir menu de Login e Cadastro">
+                            <svg width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M6.5 7.5c0 3.035 2.465 5.5 5.5 5.5s5.5-2.465 5.5-5.5S15.035 2 12 2a5.503 5.503 0 0 0-5.5 5.5Zm1.5 0c0-2.205 1.795-4 4-4s4 1.795 4 4-1.795 4-4 4-4-1.795-4-4Zm10.57 10.91 1.015 3.785 1.45-.39-1.015-3.785a4.762 4.762 0 0 0-4.59-3.52H8.57a4.752 4.752 0 0 0-4.59 3.52l-1.015 3.785 1.45.39L5.43 18.41A3.253 3.253 0 0 1 8.57 16h6.86c1.47 0 2.76.99 3.14 2.41Z"
+                                    fill="currentColor" />
+                            </svg>
+                        </summary>
+                        <div class="user-menu-options">
+                            <a href="/frontend/pages/login.html">Login</a>
+                            <a href="/frontend/pages/cadastro.html">Cadastro</a>
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </nav>
+    </header>
 
     <main class="main-container">
         <div class="quiz-wrapper">
@@ -60,7 +77,9 @@
                                 <span class="option-text">Anotar apenas as compras grandes</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Errado: Fazer anotações é essencial para uma boa organização financeira, porém ignorar as compras menores pode acabar deixando passar gastos irrelevantes ou detalhes importantes.</p>
+                                <p class="feedback-text">Errado: Fazer anotações é essencial para uma boa organização
+                                    financeira, porém ignorar as compras menores pode acabar deixando passar gastos
+                                    irrelevantes ou detalhes importantes.</p>
                             </div>
                         </div>
 
@@ -70,7 +89,8 @@
                                 <span class="option-text">Planejar e acompanhar receitas e despesas</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Correto: Ter um planejamento e acompanhar as suas receitas e despesas é muito importante para ter um bom orçamento pessoal.</p>
+                                <p class="feedback-text">Correto: Ter um planejamento e acompanhar as suas receitas e
+                                    despesas é muito importante para ter um bom orçamento pessoal.</p>
                             </div>
                         </div>
 
@@ -80,7 +100,8 @@
                                 <span class="option-text">Guardar todo o dinheiro recebido</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Errado: Guardar dinheiro é importante, porem isso acaba sendo uma atitude não planejada perante a existencia de gastos diarios e mensais.</p>
+                                <p class="feedback-text">Errado: Guardar dinheiro é importante, porem isso acaba sendo
+                                    uma atitude não planejada perante a existencia de gastos diarios e mensais.</p>
                             </div>
                         </div>
 
@@ -90,7 +111,9 @@
                                 <span class="option-text">Usar o limite do cartão como renda</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Errado: Usar o limite do cartão de crédito como renda é o caminho mais rápidos para o endividamento pois o limite não é seu dinheiro, é um empréstimo pré-aprovado de curto prazo com os juros mais altos do mercado.</p>
+                                <p class="feedback-text">Errado: Usar o limite do cartão de crédito como renda é o
+                                    caminho mais rápidos para o endividamento pois o limite não é seu dinheiro, é um
+                                    empréstimo pré-aprovado de curto prazo com os juros mais altos do mercado.</p>
                             </div>
                         </div>
                     </div>
@@ -110,27 +133,30 @@
                                 <span class="option-text">Um valor de liquido usado para imprevistos</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Correto: A reserva de emergência deve ficar em aplicações seguras e com fácil acesso para cobrir possiveis imprevistos do dia a dia.</p>
+                                <p class="feedback-text">Correto: A reserva de emergência deve ficar em aplicações
+                                    seguras e com fácil acesso para cobrir possiveis imprevistos do dia a dia.</p>
                             </div>
                         </div>
-                        
+
                         <div class="option-card" data-correct="false">
                             <div class="option-main">
                                 <span class="option-letter">B</span>
                                 <span class="option-text">O saldo disponível no cheque especial</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Errado: Cheque especial é crédito caro do banco, não dinheiro seu reservado para emergências.</p>
+                                <p class="feedback-text">Errado: Cheque especial é crédito caro do banco, não dinheiro
+                                    seu reservado para emergências.</p>
                             </div>
                         </div>
-                        
+
                         <div class="option-card" data-correct="false">
                             <div class="option-main">
                                 <span class="option-letter">C</span>
                                 <span class="option-text">Dinheiro guardado para viagens de férias</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Errado: Viagens são metas planejadas, não emergências. A reserva serve para imprevistos como perda de renda ou problemas de saúde.</p>
+                                <p class="feedback-text">Errado: Viagens são metas planejadas, não emergências. A
+                                    reserva serve para imprevistos como perda de renda ou problemas de saúde.</p>
                             </div>
                         </div>
 
@@ -140,7 +166,8 @@
                                 <span class="option-text">A soma das parcelas do cartão</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Errado: Parcelas futuras são compromissos de gasto, e não uma reserva financeira.</p>
+                                <p class="feedback-text">Errado: Parcelas futuras são compromissos de gasto, e não uma
+                                    reserva financeira.</p>
                             </div>
                         </div>
                     </div>
@@ -149,7 +176,8 @@
                 <!--Pergunta 3-->
                 <section class="question-item hidden">
                     <div class="question-header">
-                        <h1 class="question-title">Qual é o principal risco de pagar apenas o valor mínimo da fatura?</h1>
+                        <h1 class="question-title">Qual é o principal risco de pagar apenas o valor mínimo da fatura?
+                        </h1>
                         <p class="question-subtitle">Selecione uma alternativa para continuar</p>
                     </div>
 
@@ -160,7 +188,8 @@
                                 <span class="option-text">Perder o cashback das compras à vista</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Errado: O maior impacto não é o cashback, mas sim os juros altos que incidem sobre o saldo restante.</p>
+                                <p class="feedback-text">Errado: O maior impacto não é o cashback, mas sim os juros
+                                    altos que incidem sobre o saldo restante.</p>
                             </div>
                         </div>
 
@@ -170,27 +199,30 @@
                                 <span class="option-text">Zerar o limite do cartão para sempre</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Errado: O limite fica restrito conforme o saldo devedor, não zerado permanentemente.</p>
+                                <p class="feedback-text">Errado: O limite fica restrito conforme o saldo devedor, não
+                                    zerado permanentemente.</p>
                             </div>
                         </div>
-                        
+
                         <div class="option-card" data-correct="false">
                             <div class="option-main">
                                 <span class="option-letter">C</span>
                                 <span class="option-text">Bloquear automaticamente a conta corrente</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Errado: Pagar o mínimo evita atraso imediato, mas gera juros sobre o restante da fatura.</p>
+                                <p class="feedback-text">Errado: Pagar o mínimo evita atraso imediato, mas gera juros
+                                    sobre o restante da fatura.</p>
                             </div>
                         </div>
-                        
+
                         <div class="option-card" data-correct="true">
                             <div class="option-main">
                                 <span class="option-letter">D</span>
                                 <span class="option-text">Entrar no crédito rotativo com juros elevados</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Correto: O saldo não pago entra no rotativo da fatura, onde os juros costumam ser altos e fazem a dívida crescer rápido.</p>
+                                <p class="feedback-text">Correto: O saldo não pago entra no rotativo da fatura, onde os
+                                    juros costumam ser altos e fazem a dívida crescer rápido.</p>
                             </div>
                         </div>
                     </div>
@@ -210,17 +242,19 @@
                                 <span class="option-text">Custos recorrentes e previsíveis</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Correto: Despesas fixas tendem a ter valor previsível todo mês, facilitando o planejamento do orçamento.</p>
+                                <p class="feedback-text">Correto: Despesas fixas tendem a ter valor previsível todo mês,
+                                    facilitando o planejamento do orçamento.</p>
                             </div>
                         </div>
-                        
+
                         <div class="option-card" data-correct="false">
                             <div class="option-main">
                                 <span class="option-letter">B</span>
                                 <span class="option-text">Gastos que mudam toda semana por impulso</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Errado: Gastos variáveis ou por impulso mudam bastante e não são tão previsiveis.</p>
+                                <p class="feedback-text">Errado: Gastos variáveis ou por impulso mudam bastante e não
+                                    são tão previsiveis.</p>
                             </div>
                         </div>
 
@@ -230,7 +264,8 @@
                                 <span class="option-text">Apenas impostos pagos uma vez por ano</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Errado: Gastos anuais também entram no planejamento, mas despesas fixas são ao decorrer dos meses ou dias.</p>
+                                <p class="feedback-text">Errado: Gastos anuais também entram no planejamento, mas
+                                    despesas fixas são ao decorrer dos meses ou dias.</p>
                             </div>
                         </div>
 
@@ -240,7 +275,8 @@
                                 <span class="option-text">Qualquer compra feita no débito</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Errado: A forma de pagamento não define sozinha se uma despesa é fixa ou variável.</p>
+                                <p class="feedback-text">Errado: A forma de pagamento não define sozinha se uma despesa
+                                    é fixa ou variável.</p>
                             </div>
                         </div>
                     </div>
@@ -261,7 +297,8 @@
                                 </span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Errado: Investir o seu dinheiro sem o conhecimento de quanto sera necessario vai prejudicar a sua vida economica.</p>
+                                <p class="feedback-text">Errado: Investir o seu dinheiro sem o conhecimento de quanto
+                                    sera necessario vai prejudicar a sua vida economica.</p>
                             </div>
                         </div>
 
@@ -271,17 +308,20 @@
                                 <span class="option-text">Pedir um empréstimo para testar o limite</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Errado: Emprestimos devem sempre ser feitos com cuidado e muito planejamento dependendo da quantia solicitada.</p>
+                                <p class="feedback-text">Errado: Emprestimos devem sempre ser feitos com cuidado e muito
+                                    planejamento dependendo da quantia solicitada.</p>
                             </div>
                         </div>
 
                         <div class="option-card" data-correct="true">
                             <div class="option-main">
                                 <span class="option-letter">C</span>
-                                <span class="option-text">Mapear quanto dinheiro entra e quanto sai todos os meses</span>
+                                <span class="option-text">Mapear quanto dinheiro entra e quanto sai todos os
+                                    meses</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Correto: Mapear seus ganhos e seus custos diversos facilita muito ao criar o seu planejamento financeiro.</p>
+                                <p class="feedback-text">Correto: Mapear seus ganhos e seus custos diversos facilita
+                                    muito ao criar o seu planejamento financeiro.</p>
                             </div>
                         </div>
 
@@ -291,7 +331,8 @@
                                 <span class="option-text">Cancelar todas as contas bancárias</span>
                             </div>
                             <div class="option-feedback">
-                                <p class="feedback-text">Errado: Cancelar certas contas pode ajudar na economia porem todas elas podem render outros problemas e dificultar a sua vida.</p>
+                                <p class="feedback-text">Errado: Cancelar certas contas pode ajudar na economia porem
+                                    todas elas podem render outros problemas e dificultar a sua vida.</p>
                             </div>
                         </div>
                     </div>
@@ -323,13 +364,14 @@
                         </p>
                     </div>
                 </section>
-                
+
             </div>
 
             <div class="actions-row" id="actionsRow">
                 <button id="confirmBtn" class="btn-confirm" disabled>
                     <span>Confirmar resposta</span>
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
                         <line x1="5" y1="12" x2="19" y2="12"></line>
                         <polyline points="12 5 19 12 12 19"></polyline>
                     </svg>
@@ -338,7 +380,8 @@
                 <button id="nextBtn" class="btn-next hidden">
                     <span data-rotulo="proxima">Proxima questão</span>
                     <span data-rotulo="resultado" class="hidden">Ver resultado</span>
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
                         <line x1="5" y1="12" x2="19" y2="12"></line>
                         <polyline points="12 5 19 12 12 19"></polyline>
                     </svg>
@@ -347,7 +390,8 @@
                 <!-- mudar o # para a tela inicial -->
                 <a id="linkInicio" href="../quiz/trilha.html" class="btn-inicio-final hidden">
                     <span>Página Inicial</span>
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
                         <line x1="5" y1="12" x2="19" y2="12"></line>
                         <polyline points="12 5 19 12 12 19"></polyline>
                     </svg>
@@ -355,7 +399,8 @@
             </div>
 
             <div class="motivational-tip">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
                     <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
                     <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
                 </svg>
@@ -374,5 +419,7 @@
     </footer>
 
     <script src="../../js/quiz/quiz.js"></script>
+    <script src="../../js/menu.js"></script>
 </body>
+
 </html>
