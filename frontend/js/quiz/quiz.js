@@ -1,5 +1,5 @@
 const LIMITE_PERGUNTAS = 5;
-const ID_MODULO_QUIZ = "1";
+const idModuloQuiz = document.body.dataset.modulo || "1";
 
 const todasPerguntas = Array.from(
   document.querySelectorAll(".question-item:not(#telaResultado)")
@@ -137,7 +137,7 @@ function mostrarResultadoFinal() {
   totalPerguntasFinal.textContent = total;
 
   if (pontuacao === total) {
-    localStorage.setItem(`rendex_modulo_${ID_MODULO_QUIZ}_concluido`, "true");
+    localStorage.setItem(`rendex_modulo_${idModuloQuiz}_concluido`, "true");
   }
 
   if (pontuacao >= 4) {
