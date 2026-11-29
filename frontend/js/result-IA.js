@@ -1,18 +1,18 @@
 function calcularDespesas() {
   const camposDespesas = document.querySelectorAll(".gastos input[type='number']");
   let totalDespesas = 0;
-  
+
   camposDespesas.forEach((campo) => {
     const valor = parseFloat(campo.value);
     if (!isNaN(valor)) {
       totalDespesas += valor;
     }
   });
-  
+
   return totalDespesas;
 }
 
-function gastosDetalhados(){
+function gastosDetalhados() {
   const camposDespesas = document.querySelectorAll(".gastos input[type='number']");
   return Array.from(camposDespesas).map((campo) => {
     const valor = parseFloat(campo.value);
@@ -23,12 +23,22 @@ function gastosDetalhados(){
   }).filter(Boolean);
 }
 
+function ganhosDetalhoados() {
+  const camposGanhos = document.querySelectorAll(".ganhos input[type='number']");
+  return Array.from(camposGanhos).map((campo) => {
+    const valor = parseFloat(campo.value);
+    if (!isNaN(valor)) {
+      return { nome: campo.className, valor: valor };
+    }
+    return null;
+  }).filter(Boolean);
+}
+
 async function gerarSituacao() {
   const campoDescricao = document.getElementById("resposta-ia");
-  const campoRenda = document.getElementById("renda");
   const resultadoDespesas = calcularDespesas();
   const detalheDespesas = gastosDetalhados();
-  const resultadoRenda = Number(campoRenda?.value);
+  const resultadoRenda = ganhosDetalhoados().reduce((total, ganho) => total + ganho.valor, 0);
 
   if (!campoDescricao || !Number.isFinite(resultadoRenda) || resultadoRenda < 0) {
     console.error("Preencha os campos de renda e despesas antes de gerar a descrição.");
@@ -68,6 +78,6 @@ async function gerarSituacao() {
 }
 
 document.getElementById("form-financeiro").addEventListener("submit", (event) => {
-    event.preventDefault();
-    gerarSituacao();
-  });
+  event.preventDefault();
+  gerarSituacao();
+});

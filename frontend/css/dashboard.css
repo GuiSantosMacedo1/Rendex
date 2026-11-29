@@ -383,6 +383,7 @@ input,
 textarea {
   width: 100%;
   padding: 12px;
+  font-family: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
   background-color: var(--bg-page);
   border: 1px solid var(--border-card);
   border-radius: 7px;
