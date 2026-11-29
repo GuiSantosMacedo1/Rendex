@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" rx="28" fill="#0F172A"/>
+  
+  <!-- R arredondado -->
+  <g fill="none" stroke="#E8EEFA" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 22.5 93 L 22.5 35 L 42 35 A 16.5 16.5 0 0 1 42 68 L 22.5 68"/>
+    <path d="M 42.5 68 L 58.5 93"/>
+  </g>
+  
+  <!-- x laranja alinhado na base -->
+  <g fill="none" stroke="#FA5A19" stroke-width="13.5" stroke-linecap="round">
+    <line x1="78.75" y1="58" x2="105.75" y2="93"/>
+    <line x1="105.75" y1="58" x2="78.75" y2="93"/>
+  </g>
+</svg>
