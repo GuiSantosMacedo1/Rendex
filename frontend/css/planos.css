@@ -345,7 +345,7 @@ main {
     & p {
       font-size: 50px;
       color: var(--header-texto);
-      font-weight: 700;
+      font-weight: 500;
     }
   }
 }
