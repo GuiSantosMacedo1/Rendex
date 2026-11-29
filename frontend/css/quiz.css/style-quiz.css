@@ -63,7 +63,7 @@ body {
 }
 
 .logo span {
-  color: var(--header-laranja);
+  color: var(--secundary-red);
 }
 
 .nav-links {
