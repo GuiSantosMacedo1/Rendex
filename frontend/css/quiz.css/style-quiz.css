@@ -12,7 +12,6 @@
     --text-disabled: #6b778d;
 
     --font-primaria: 'Nunito', sans-serif;
-    --font-secundaria: Arial, sans-serif;
 }
 
 * {
@@ -65,7 +64,7 @@ body {
 .nav-links a {
     color: var(--text-muted);
     text-decoration: none;
-    font-family: var(--font-secundaria);
+    font-family: var(--font-primaria);
     font-size: 0.78rem;
     transition: color 0.2s;
 }
@@ -146,7 +145,7 @@ body {
 }
 
 .question-subtitle {
-    font-family: var(--font-secundaria);
+    font-family: var(--font-primaria);
     font-size: 0.85rem;
     color: var(--text-muted);
 }
@@ -318,7 +317,7 @@ body {
     justify-content: center;
     gap: 10px;
     color: var(--text-muted);
-    font-family: var(--font-secundaria);
+    font-family: var(--font-primaria);
     font-size: 0.82rem;
 }
 
@@ -330,7 +329,7 @@ body {
     border-top: 1px solid var(--dark);
     padding: 20px;
     text-align: center;
-    font-family: var(--font-secundaria);
+    font-family: var(--font-primaria);
 }
 
 .footer-links {
@@ -417,7 +416,7 @@ body {
 }
 
 .resultado-complemento {
-    font-family: var(--font-secundaria);
+    font-family: var(--font-primaria);
     font-size: 0.9rem;
     color: var(--text-muted);
     margin: -6px 0 0;
