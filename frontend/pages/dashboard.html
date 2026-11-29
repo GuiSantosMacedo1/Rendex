@@ -1,25 +1,33 @@
-<!doctype html>
-<html lang="pt-BR">
+<!DOCTYPE html>
+<html lang="pt-br">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Dashboard Financeiro | Rendex</title>
-
-  <link rel="stylesheet" href="../css/dashboard.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Dashboard</title>
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon-sem-fundo.svg">
 </head>
 
 <body>
   <header class="header">
     <h1 class="logo">Rende<span>x</span></h1>
-
     <nav>
+      <span class="material-symbols-outlined" id="menu-barras" role="button" tabindex="0" aria-label="Abrir menu"
+        aria-expanded="false">
+        menu
+      </span>
       <ul class="nav-links">
         <li><a href="/index.html">Início</a></li>
         <li><a href="/frontend/pages/dashboard.html" class="active">Dashboard</a></li>
-        <li><a href="#">Trilha de Aprendizado</a></li>
+        <li><a href="../pages/quiz/trilha.html">Trilha de Aprendizado</a></li>
         <li><a href="/frontend/pages/calculadora.html">Calculadora</a></li>
         <li><a href="/frontend/pages/pagina-de-noticia.html">Radar de Notícias</a></li>
         <li><a href="/frontend/pages/como-sair-das-dividas.html">Sair das Dívidas</a></li>
@@ -45,15 +53,18 @@
   <main id="dashboard">
     <section class="introducao">
       <h2>Dashboard</h2>
-      <p>Coloque o que você ganha e o que você gasta (nada sai do seu navegador). No final você
-        recebe um diagnóstico, uma planilha pronta pra baixar e pode tirar dúvidas com a IA.</p>
+      <p>
+        Coloque o que você ganha e o que você gasta (nada sai do seu navegador). No final você recebe um diagnóstico,
+        uma
+        planilha pronta pra baixar e pode tirar dúvidas com a IA.
+      </p>
     </section>
 
     <div class="dashboard-container">
       <section class="card">
         <div class="card-header">
           <h3>Suas finanças</h3>
-          <button class="btn-primario add-gastos" id="btn-add">Adicionar</button>
+          <button class="add-gastos" id="btn-add">Adicionar</button>
         </div>
 
         <form id="form-financeiro">
@@ -74,11 +85,11 @@
 
             <label for="lazer">Lazer (R$)</label>
             <input class="lazer" type="number" id="lazer" min="0" step="0.01" value="0" />
-
           </div>
           <div class="btn-container">
-            <button style="margin-right: 8px;" type="submit" class="btn-primario">Minha situação</button>
-            <button class="btn-secundario">Baixar planilha (.xlsx)</button>
+            <button style="margin-right: 8px" type="submit" class="btn-primario" id="btn-minha-situacao">Minha
+              situação</button>
+            <button type="button" class="btn-secundario" id="btn-exportar-excel">Baixar planilha (.xlsx)</button>
           </div>
         </form>
       </section>
@@ -87,50 +98,110 @@
         <div class="card">
           <h3>Pergunte para à IA ✨</h3>
 
-          <p>Oi! Pergunta o que quiser sobre o suas finanças ou dúvidas sobre o mundo
-            financeiro.</p>
+          <p>Oi! Pergunta o que quiser sobre o suas finanças ou dúvidas sobre o mundo financeiro.</p>
 
           <div class="input-IA">
             <input type="text" id="pergunta-ia" placeholder="Ex: Com meu salário qual seria o melhor investimento?" />
-            <button class="btn-primario" id="btn-analise-ia" type="button" onclick="gerarRaioX()">Enviar</button>
+            <button class="btn-primario" id="btn-analise-ia" type="button">Enviar</button>
           </div>
+          <span class="error-message"></span>
 
-          <textarea id="resposta-ia" rows="4" cols="50" readonly
+          <textarea id="resposta-ia" cols="50" disabled
             placeholder="Pergunte e a IA irá responder sua dúvida"></textarea>
         </div>
       </section>
     </div>
 
-    <div class="overlay" id="overlay">
-      <div class="card">
-        <div class="cadastro-gastos">
-          <h3 for="novo-gasto">Novo gasto / Renda (R$)</h3>
-          <div class="tipo-cadastro">
-            <span>Tipo de categoria</span>
+    <dialog class="card" id="card-gastos" aria-labelledby="Cadastro de gastos e rendas">
+      <div class=" cadastro-gastos">
+        <button type="button" class="modal-fechar" id="btn-fechar" aria-label="Fechar modal">
+          <svg width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="m20.28 4.78-1.06-1.06L12 10.94 4.78 3.72 3.72 4.78 10.94 12l-7.22 7.22 1.06 1.06L12 13.06l7.22 7.22 1.06-1.06L13.06 12l7.22-7.22Z"
+              fill="currentColor" />
+          </svg>
+        </button>
+        <h3 id="titulo-gastos">Novo gasto / Renda (R$)</h3>
+        <div class="tipo-cadastro">
+          <span class="span-tipo">Tipo de categoria</span>
 
-            <label class="opcao-checkbox-gasto">
-              <input type="radio" name="tipo-cadastro" id="radio-gasto" value="gasto" checked />
-              <span>Gasto</span>
-              <p id="descricao-gasto" style="display: none;"></p>
-            </label>
-            <label class="opcao-checkbox-renda">
-              <input type="radio" name="tipo-cadastro" id="radio-renda" value="renda" />
-              <span>Renda</span>
-              <p id="descricao-renda" style="display: none;"></p>
-            </label>
-          </div>
-
-          <label for="">Nome da categoria</label>
-          <input type="text" id="nova-info" placeholder="Ex: Alimentação" />
-          <button type="button" class="btn-primario" id="btn-salvar">Salvar</button>
+          <label class="opcao-checkbox-gasto">
+            <input type="radio" name="tipo-cadastro" id="radio-gasto" value="gasto" checked />
+            <span>Gasto</span>
+            <p id="descricao-gasto" style="display: none"></p>
+          </label>
+          <label class="opcao-checkbox-renda">
+            <input type="radio" name="tipo-cadastro" id="radio-renda" value="renda" />
+            <span>Renda</span>
+            <p id="descricao-renda" style="display: none"></p>
+          </label>
         </div>
+
+        <label for="">Nome da categoria</label>
+        <input type="text" id="nova-info" placeholder="Ex: Alimentação" />
+        <span class="error-message"></span>
+        <button type="button" class="btn-primario" id="btn-salvar">Salvar</button>
       </div>
-    </div>
+    </dialog>
   </main>
 
-  <script src="js/financeiro.js"></script>
-  <script src="js/result-IA.js"></script>
-  <script src="/frontend/js/menu.js"></script>
+  <footer class="footer">
+    <ul class="footer-content">
+      <li>
+        <a href="https://github.com/GustavoOSants/Rendex" class="footer-github" target="_blank"
+          rel="noopener noreferrer">
+          GitHub
+        </a>
+      </li>
+
+      <li>
+        <a href="https://linktr.ee/RendexProa">Linktree</a>
+      </li>
+      <li>
+
+        <a href="https://www.serasaexperian.com.br/transforme-se/" class="footer-sponsors" target="_blank"
+          rel="noopener noreferrer">
+          Patrocinadores
+        </a>
+      </li>
+    </ul>
+
+    <div class="footer-bottom">
+      <p>© 2026 Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <div id="notificacao" class="notificacao" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/exceljs@4.4.0/dist/exceljs.min.js"></script>
+
+  <script src="../js/notificacoes.js"></script>
+  <script src="../js/financeiro.js"></script>
+  <script src="../js/result-IA.js"></script>
+  <script src="../js/exportar-excel.js"></script>
+  <script src="../js/menu.js"></script>
+
+  <script>
+    const dialogGastos = document.getElementById('card-gastos');
+    const btnAdicionar = document.getElementById('btn-add');
+    const btnFecharDialog = document.getElementById('btn-fechar');
+    const btnSalvar = document.getElementById('btn-salvar');
+
+    btnAdicionar.addEventListener('click', () => {
+      if (!dialogGastos.open) dialogGastos.showModal();
+    });
+
+    btnFecharDialog.addEventListener('click', () => dialogGastos.close());
+
+    btnSalvar.addEventListener('click', () => {
+      dialogGastos.close();
+    });
+
+    dialogGastos.addEventListener('click', (event) => {
+      if (event.target === dialogGastos) dialogGastos.close();
+    });
+  </script>
 </body>
 
 </html>
