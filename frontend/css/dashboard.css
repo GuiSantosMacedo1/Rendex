@@ -259,6 +259,7 @@ main {
 .introducao h2 {
   font-size: 30px;
   margin-bottom: 8px;
+  font-weight: 900;
 }
 
 .introducao p {
