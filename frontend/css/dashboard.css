@@ -502,12 +502,13 @@ button {
 
 .add-gastos {
   background-color: transparent;
-  color: var(--header-texto);
+  color: var(--header-laranja);
   border: 2px solid var(--header-laranja);
 }
 
 .add-gastos:hover {
   background-color: var(--header-laranja);
+  color: var(--header-texto);
   transform: translateY(-2px);
 }
 
