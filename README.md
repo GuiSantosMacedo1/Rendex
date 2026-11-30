@@ -88,10 +88,10 @@ Para executar o nosso site:
 ![Print de tela da pagina index do Rendex no mobile](frontend/images/index-mobile.png)
 
 ### Dashboard
-![Print de tela da pagina dashboard do Rendex no mobile](frontend/images/Dashboard-mobile.png)
+![Print de tela da pagina dashboard do Rendex no mobile](frontend/images/dashboard-mobile.png)
 
 ### Quizes
-![Print de tela da pagina de quizes do Rendex no mobile](frontend/images/Quizes-mobile.png)
+![Print de tela da pagina de quizes do Rendex no mobile](frontend/images/quizes-mobile.png)
 
 ### Pergunta
 ![Print de tela de uma das perguntas do Rendex no mobile](frontend/images/pergunta-mobile.png)
@@ -100,10 +100,10 @@ Para executar o nosso site:
 ![Print de tela de uma das perguntas do Rendex no mobile](frontend/images/resultado-mobile.png)
 
 ### Calculadora de Investimentos
-![Print de tela da pagina calculadora de investimentos do Rendex no mobile](frontend/images/Calculadora-mobile.png)
+![Print de tela da pagina calculadora de investimentos do Rendex no mobile](frontend/images/calculadora-mobile.png)
 
 ### Radar de noticias Rendex
-![Print de tela da pagina de noticias do Rendex no mobile](frontend/images/Noticias-mobile.png)
+![Print de tela da pagina de noticias do Rendex no mobile](frontend/images/noticias-mobile.png)
 
 ### Como sair das dividas
 ![Print de tela da pagina de como sair das dividas do Rendex no mobile](frontend/images/dividas-mobile.png)
@@ -112,4 +112,7 @@ Para executar o nosso site:
 ![Print de tela da pagina de cadastro do Rendex no mobile](frontend/images/cadastro-mobile.png)
 
 ### Login
-![Print de tela da pagina de login do Rendex no mobile](frontend/images/Login-mobile.png)
+![Print de tela da pagina de login do Rendex no mobile](frontend/images/login-mobile.png)
+
+### Menu Hamburguer
+![Print de tela do menu hamburguer do Rendex](frontend/images/menu-hamburguer.png)
