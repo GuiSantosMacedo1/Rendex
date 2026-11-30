@@ -49,5 +49,67 @@ Para executar o nosso site:
 6. Abra o site.
 
 
-## Imagens das telas
+## Imagens das telas no Desktop
 
+### Index
+![Print de tela da pagina index do Rendex](frontend/images/index-desktop.png)
+
+### Dashboard
+![Print de tela da pagina dashboard do Rendex](frontend/images/Dashboard-desktop.png)
+
+### Quizes
+![Print de tela da pagina de quizes do Rendex](frontend/images/Quizes-desktop.png)
+
+### Pergunta
+![Print de tela de uma das perguntas do Rendex](frontend/images/pergunta-desktop.png)
+
+### Tela de resultados
+![Print de tela de uma das perguntas do Rendex](frontend/images/resultado-desktop.png)
+
+### Calculadora de Investimentos
+![Print de tela da pagina calculadora de investimentos do Rendex](frontend/images/Calculadora-desktop.png)
+
+### Radar de noticias Rendex
+![Print de tela da pagina de noticias do Rendex](frontend/images/Noticias-desktop.png)
+
+### Como sair das dividas
+![Print de tela da pagina de como sair das dividas do Rendex](frontend/images/dividas-desktop.png)
+
+### Cadastro
+![Print de tela da pagina de cadastro do Rendex](frontend/images/cadastro-desktop.png)
+
+### Login
+![Print de tela da pagina de login do Rendex](frontend/images/Login-desktop.png)
+
+
+## Imagens das telas no mobile
+
+### Index
+![Print de tela da pagina index do Rendex no mobile](frontend/images/index-mobile.png)
+
+### Dashboard
+![Print de tela da pagina dashboard do Rendex no mobile](frontend/images/Dashboard-mobile.png)
+
+### Quizes
+![Print de tela da pagina de quizes do Rendex no mobile](frontend/images/Quizes-mobile.png)
+
+### Pergunta
+![Print de tela de uma das perguntas do Rendex no mobile](frontend/images/pergunta-mobile.png)
+
+### Tela de resultados
+![Print de tela de uma das perguntas do Rendex no mobile](frontend/images/resultado-mobile.png)
+
+### Calculadora de Investimentos
+![Print de tela da pagina calculadora de investimentos do Rendex no mobile](frontend/images/Calculadora-mobile.png)
+
+### Radar de noticias Rendex
+![Print de tela da pagina de noticias do Rendex no mobile](frontend/images/Noticias-mobile.png)
+
+### Como sair das dividas
+![Print de tela da pagina de como sair das dividas do Rendex no mobile](frontend/images/dividas-mobile.png)
+
+### Cadastro
+![Print de tela da pagina de cadastro do Rendex no mobile](frontend/images/cadastro-mobile.png)
+
+### Login
+![Print de tela da pagina de login do Rendex no mobile](frontend/images/Login-mobile.png)
