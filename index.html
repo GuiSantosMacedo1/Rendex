@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0c1426" />
+  <title>Rendex</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon-sem-fundo.svg">
+
+</head>
+
+<body>
+  <header class="header">
+    <h1 class="logo">Rende<span>x</span></h1>
+    <nav>
+      <span class="material-symbols-outlined" id="menu-barras" role="button" tabindex="0" aria-label="Abrir menu"
+        aria-expanded="false">
+        menu
+      </span>
+      <ul class="nav-links">
+        <li><a href="/index.html" class="active">Início</a></li>
+        <li><a href="/frontend/pages/dashboard.html">Dashboard</a></li>
+        <li><a href="/frontend/pages/quiz/trilha.html">Trilha de Aprendizado</a></li>
+        <li><a href="/frontend/pages/calculadora.html">Calculadora</a></li>
+        <li><a href="/frontend/pages/pagina-de-noticia.html">Radar de Notícias</a></li>
+        <li><a href="/frontend/pages/como-sair-das-dividas.html">Sair das Dívidas</a></li>
+        <li class="user-menu">
+          <details>
+            <summary aria-label="Abrir menu de Login e Cadastro">
+              <svg width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M6.5 7.5c0 3.035 2.465 5.5 5.5 5.5s5.5-2.465 5.5-5.5S15.035 2 12 2a5.503 5.503 0 0 0-5.5 5.5Zm1.5 0c0-2.205 1.795-4 4-4s4 1.795 4 4-1.795 4-4 4-4-1.795-4-4Zm10.57 10.91 1.015 3.785 1.45-.39-1.015-3.785a4.762 4.762 0 0 0-4.59-3.52H8.57a4.752 4.752 0 0 0-4.59 3.52l-1.015 3.785 1.45.39L5.43 18.41A3.253 3.253 0 0 1 8.57 16h6.86c1.47 0 2.76.99 3.14 2.41Z"
+                  fill="currentColor" />
+              </svg>
+            </summary>
+            <div class="user-menu-options">
+              <a href="/frontend/pages/login.html">Login</a>
+              <a href="/frontend/pages/cadastro.html">Cadastro</a>
+            </div>
+          </details>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- INÍCIO -->
+    <section class="home" id="inicio">
+      <div class="hero">
+        <div class="hero-content">
+          <h1>Rende<span>x</span></h1>
+
+          <p class="hero-description">
+            Pra quem tá endividado, pra quem tá começando agora e pra quem só
+            quer entender melhor a grana. Aprenda a investir do zero, descubra
+            pra onde vai seu dinheiro e saia das dívidas, com números de
+            verdade e sem enrolação de banco.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="frontend/pages/dashboard.html" class="btn green">Minha situação →</a>
+            <a href="frontend/pages/como-sair-das-dividas.html" class="btn orange">Tô no vermelho</a>
+          </div>
+        </div>
+
+        <div class="featured-card">
+          <span class="featured-label">DESTAQUE RENDEX</span>
+          <h3>Saúde Financeira da GenZ</h3>
+
+          <p>
+            Segundo dados recentes da Serasa e Banco Central, mais de 80
+            milhões de brasileiros enfrentam restrições de crédito. O Rendex
+            traz métricas limpas pra você zerar pendências e multiplicar
+            patrimônio.
+          </p>
+
+          <div class="featured-footer">
+            <span>Copom &amp; IBGE Atualizados</span>
+            <strong>100% Gratuito</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="home-bottom">
+        <div class="section-title">
+          <h2>Por onde começar no Rendex?</h2>
+          <p>Explore nossas ferramentas e aprenda no seu ritmo.</p>
+        </div>
+
+        <div class="cards-grid">
+          <a href="#trilha" class="info-card">
+            <h3>Quiz de Finanças ↓</h3>
+            <p>
+              6 módulos completos: reserva de emergência, juros, renda fixa,
+              bolsa de valores, IR e prevenção de golpes.
+            </p>
+            <span class="card-link">Ir para seção ↓</span>
+          </a>
+
+          <a href="#dashboard" class="info-card">
+            <h3>Dashboard</h3>
+            <p>
+              Preencha seus ganhos e gastos, descubra pra onde vai sua grana e
+              baixe sua planilha pronta.
+            </p>
+            <span class="card-link">Ir para seção ↓</span>
+          </a>
+
+          <a href="#calculadora" class="info-card">
+            <h3>Calculadora de juros compostos ↓</h3>
+            <p>
+              Simule Tesouro Selic, CDB, LCI/LCA e Poupança lado a lado,
+              descontando IR e inflação.
+            </p>
+            <span class="card-link">Ir para seção ↓</span>
+          </a>
+
+          <a href="#trilha" class="info-card">
+            <h3>Quiz de Investimentos</h3>
+            <p>
+              Principais indicadores econômicos e matérias completas sobre
+              Selic, inflação e endividamento.
+            </p>
+            <span class="card-link">Ir para seção ↓</span>
+          </a>
+
+          <a href="#dividas" class="info-card">
+            <h3>Como sair das dívidas</h3>
+            <p>
+              Simulador de tempo de quitação, orientações sobre o Desenrola
+              Brasil e plano prático de ataque em 6 passos.
+            </p>
+            <span class="card-link">Ir para seção ↓</span>
+          </a>
+
+          <a href="#noticias" class="info-card">
+            <h3>Radar de notícias ↓</h3>
+            <p>
+              Principais indicadores econômicos e matérias completas sobre
+              Selic, inflação e endividamento.
+            </p>
+            <span class="card-link">Ir para seção ↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section class="dashboard" id="dashboard">
+      <div class="dashboard-container">
+        <div class="section-heading">
+          <h2>Dashboard</h2>
+          <p>
+            Coloque o que você ganha e o que você gasta (nada sai do seu
+            navegador). No final você recebe um diagnóstico, uma planilha
+            pronta pra baixar e pode tirar dúvidas com a IA.
+          </p>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="finance-card">
+            <div class="card-header">
+              <h3>Suas finanças</h3>
+              <a href="frontend/pages/dashboard.html"><button class="small-btn" type="button">Adicionar</button></a>
+            </div>
+
+            <div class="finance-group gains">
+              <h4>GANHOS</h4>
+              <label for="renda">Salário / renda líquida (R$)</label>
+              <input id="renda" type="number" value="3000" placeholder="0" />
+            </div>
+
+            <div class="finance-group expenses">
+              <h4>GASTOS</h4>
+
+              <label for="moradia">Moradia (R$)</label>
+              <input id="moradia" type="number" value="900" placeholder="0" />
+
+              <label for="transporte">Transporte (R$)</label>
+              <input id="transporte" type="number" value="200" placeholder="0" />
+
+              <label for="lazer">Lazer, delivery, streaming (R$)</label>
+              <input id="lazer" type="number" value="700" placeholder="0" />
+            </div>
+
+            <div class="finance-actions">
+              <a href="frontend/pages/dashboard.html"><button class="btn green" type="button">Minha
+                  Situação</button></a>
+              <a href="frontend/pages/dashboard.html"><button class="btn green-outline" type="button">
+                  Baixar planilha (.xlsx)
+                </button></a>
+            </div>
+          </div>
+
+          <div class="ai-card">
+            <h3>Pergunte à IA</h3>
+
+            <p>
+              Oi! Pergunta o que quiser sobre suas finanças ou dúvidas sobre o
+              mundo financeiro.
+            </p>
+
+            <div class="ai-question-row">
+              <input type="text" aria-label="Sua pergunta para a IA"
+                placeholder="Ex: Com meu salário qual seria o melhor investimento?" />
+              <a href="frontend/pages/dashboard.html"><button class="btn green" type="button">Enviar</button></a>
+            </div>
+
+            <textarea aria-label="Resposta da IA" placeholder="Pergunte e a IA irá responder sua dúvida"></textarea>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRILHA -->
+    <section class="extra-section" id="trilha">
+      <div class="section-heading">
+        <h2>Trilha de <span>aprendizagem</span></h2>
+
+        <p>
+          Siga uma jornada prática e direta, estruturada com seis módulos na
+          ordem correta. Vá marcando o que já viu para acompanhar sua
+          evolução.
+        </p>
+      </div>
+
+      <div class="learning-grid">
+        <article class="learning-card">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80"
+            alt="Finanças básicas" />
+
+          <div class="learning-content">
+            <div>
+              <span class="module-icon"><img src="frontend/images/clarity_wallet-line.png"
+                  alt="icone de carteira verde sem fundo"></span>
+              <div class="learning-content-text">
+                <h3>Quiz Finanças Básicas</h3>
+                <small>Módulo 1</small>
+                <p>
+                  Organize suas finanças, entenda seus gastos, receitas e
+                  orçamento.
+                </p>
+              </div>
+            </div>
+            <a href="frontend/pages/quiz/quiz-financas.html" class="btn green">Iniciar módulo →</a>
+          </div>
+        </article>
+
+        <article class="learning-card">
+          <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=800&q=80"
+            alt="Investimentos" />
+
+          <div class="learning-content">
+            <div>
+              <span class="module-icon"><img src="frontend/images/fluent_arrow-trending-lines-28-filled.png"
+                  alt="icone de um grafico com uma seta subindo sem fundo"></span>
+              <div class="learning-content-text">
+                <h3>Quiz Investimentos</h3>
+                <small>Módulo 2</small>
+                <p>Conheça os primeiros passos para investir e fazer seu dinheiro render.</p>
+              </div>
+            </div>
+            <a href="frontend/pages/quiz/quiz-investimento.html" class="btn green">
+              Iniciar módulo →
+            </a>
+          </div>
+        </article>
+      </div>
+      <div class="center-button news-more-button">
+        <a href="frontend/pages/quiz/trilha.html" class="btn green">Veja mais quizes</a>
+      </div>
+    </section>
+
+    <!-- CALCULADORA -->
+    <section class="extra-section" id="calculadora">
+      <div class="section-heading">
+        <h2>Calculadora de Juros Compostos</h2>
+        <p>Simule o rendimento da sua aplicação colocando os dados abaixo.</p>
+      </div>
+
+      <div class="calculator-layout">
+        <div class="calculator-form">
+          <h3>Parâmetros da simulação</h3>
+
+          <label for="valorInicial">Quanto você tem pra começar (R$)</label>
+          <input id="valorInicial" type="number" value="1000" />
+
+          <label for="aporteMensal">Quanto vai guardar por mês (R$)</label>
+          <input id="aporteMensal" type="number" value="300" />
+
+          <label for="periodo">Por quantos meses</label>
+          <input id="periodo" type="number" value="24" />
+
+          <label for="aporteExtra">Quanto vai adicionar por mês</label>
+          <input id="aporteExtra" type="number" value="150" />
+
+          <a href="frontend/pages/calculadora.html"><button class="btn green" type="button">Calcular</button></a>
+        </div>
+
+        <div class="calculator-result">
+          <div class="total-card">
+            <strong>Montante</strong>
+            <strong>R$ 8.200,00</strong>
+          </div>
+
+          <div class="chart-card">
+            <div class="chart-bars">
+              <div style="height: 40%"></div>
+              <div style="height: 53%"></div>
+              <div style="height: 65%"></div>
+              <div style="height: 77%"></div>
+              <div style="height: 90%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOTÍCIAS -->
+    <section class="extra-section" id="noticias">
+      <div class="section-heading">
+        <h2>Radar Rendex de Notícias</h2>
+        <p>
+          O que tá rolando no mercado financeiro e na economia real. Clique
+          pra ler a matéria original.
+        </p>
+      </div>
+
+      <div class="news-grid" id="newsGrid" aria-live="polite">
+        <p class="news-loading">Carregando as últimas notícias...</p>
+      </div>
+
+      <div class="center-button news-more-button">
+        <a href="frontend/pages/pagina-de-noticia.html" class="btn green">Veja mais notícias ↓</a>
+      </div>
+    </section>
+
+    <!-- DÍVIDAS -->
+    <section class="extra-section debts-section" id="dividas">
+      <div class="section-heading">
+        <h2>Estratégias para Eliminar Dívidas</h2>
+
+        <p>
+          Você não está sozinho: segundo a Serasa, são 82,8 milhões de
+          brasileiros inadimplentes. É totalmente possível sair desse ciclo
+          com método e planejamento.
+        </p>
+      </div>
+
+      <h3 class="steps-title" id="passos-dividas">
+        Plano de Ataque em 6 Passos
+      </h3>
+
+      <div class="steps-grid">
+        <article class="step-card">
+          <h3><span>1.</span> Levantamento completo</h3>
+          <p>
+            Mapeie o credor, o saldo devedor original, a taxa de juros atual e
+            os dias em atraso.
+          </p>
+        </article>
+
+        <article class="step-card">
+          <h3><span>2.</span> Contenção de gastos</h3>
+          <p>
+            Elimine assinaturas não essenciais e redirecione o supérfluo para
+            a dívida.
+          </p>
+        </article>
+
+        <article class="step-card">
+          <h3><span>3.</span> Negociação oficial</h3>
+          <p>
+            Use o Serasa Limpa Nome ou o app do banco para pedir propostas com
+            desconto à vista.
+          </p>
+        </article>
+
+        <article class="step-card">
+          <h3><span>4.</span> Substituição de passivos</h3>
+          <p>
+            Troque juros de cartão/cheque especial por uma modalidade com
+            custo efetivo menor.
+          </p>
+        </article>
+
+        <article class="step-card">
+          <h3><span>5.</span> Escolha de estratégia</h3>
+          <p>
+            Método Avalanche (maior juros primeiro) ou Bola de Neve (menor
+            saldo primeiro).
+          </p>
+        </article>
+
+        <article class="step-card">
+          <h3><span>6.</span> Reserva mínima</h3>
+          <p>
+            Construa um fundo inicial para não voltar ao cartão em
+            imprevistos.
+          </p>
+        </article>
+      </div>
+
+      <div class="debt-info-grid">
+        <article class="debt-info-card">
+          <h3>Dois métodos reconhecidos</h3>
+          <p>
+            <strong>Método Avalanche:</strong> prioriza a dívida de juros mais
+            alto. Economiza mais dinheiro no final.
+          </p>
+          <p>
+            <strong>Método Bola de Neve:</strong> prioriza a menor dívida. As
+            vitórias rápidas ajudam a manter o plano.
+          </p>
+        </article>
+
+        <article class="debt-info-card">
+          <h3>Seus direitos garantidos por lei</h3>
+          <p>
+            <strong>Teto do rotativo:</strong> juros do cartão não podem
+            passar de 100% da dívida original (Lei 14.690/2023).
+          </p>
+          <p>
+            <strong>Prescrição de cadastro:</strong> o nome sai dos cadastros
+            após 5 anos (Súmula 323 do STJ).
+          </p>
+          <p>
+            <strong>Canais oficiais:</strong> Serasa Limpa Nome, Desenrola
+            Brasil ou app do seu banco. Cuidado com fraudes.
+          </p>
+        </article>
+      </div>
+
+      <div class="center-button debt-more-button">
+        <a href="frontend/pages/como-sair-das-dividas.html" class="btn green">Veja mais sobre como sair das dívidas</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <ul class="footer-content">
+      <li>
+        <a href="https://github.com/GustavoOSants/Rendex" class="footer-github" target="_blank"
+          rel="noopener noreferrer">
+          GitHub
+        </a>
+      </li>
+
+      <li>
+        <a href="https://linktr.ee/RendexProa">Linktree</a>
+      </li>
+      <li>
+
+        <a href="https://www.serasaexperian.com.br/transforme-se/" class="footer-sponsors" target="_blank"
+          rel="noopener noreferrer">
+          Patrocinadores
+        </a>
+      </li>
+    </ul>
+
+    <div class="footer-bottom">
+      <p>© 2026 Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="frontend/js/menu.js"></script>
+
+
+  <!-- INTEGRAÇÃO DO RADAR DE NOTÍCIAS -->
+  <script>
+    const NEWS_API_URL = "https://rendex-news-api.kauadecaires.workers.dev/";
+
+    async function carregarNoticias() {
+      const newsGrid = document.getElementById("newsGrid");
+
+      if (!newsGrid) return;
+
+      newsGrid.innerHTML =
+        '<p class="news-loading">Carregando as últimas notícias...</p>';
+
+      try {
+        const response = await fetch(NEWS_API_URL, {
+          method: "GET",
+          headers: { Accept: "application/json" },
+        });
+
+        if (!response.ok) {
+          throw new Error("A API respondeu com erro " + response.status);
+        }
+
+        const data = await response.json();
+
+        if (
+          data.status !== "success" ||
+          !Array.isArray(data.results) ||
+          data.results.length === 0
+        ) {
+          throw new Error("A API não retornou notícias.");
+        }
+
+        newsGrid.replaceChildren();
+
+        data.results.slice(0, 3).forEach((noticia) => {
+          const card = document.createElement("article");
+          card.className = "news-card";
+
+          const tag = document.createElement("span");
+          tag.className = "news-tag";
+          tag.textContent = classificarNoticia(noticia.title || "");
+
+          const titulo = document.createElement("h3");
+          titulo.textContent = noticia.title || "Notícia sem título";
+
+          const descricao = document.createElement("p");
+          descricao.textContent =
+            noticia.description ||
+            "Acesse a matéria para conferir os detalhes.";
+
+          const fonte = document.createElement("small");
+          fonte.className = "news-source";
+          fonte.textContent = noticia.source
+            ? "Fonte: " + noticia.source
+            : "";
+
+          const link = document.createElement("a");
+          link.textContent = "Ler no portal original ↗";
+
+          if (noticia.link && /^https?:\/\//i.test(noticia.link)) {
+            link.href = noticia.link;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+          } else {
+            link.textContent = "Link da matéria indisponível";
+            link.classList.add("link-disabled");
+          }
+
+          card.append(tag, titulo, descricao);
+
+          if (fonte.textContent) {
+            card.appendChild(fonte);
+          }
+
+          card.appendChild(link);
+          newsGrid.appendChild(card);
+        });
+      } catch (error) {
+        console.error("Erro ao carregar notícias:", error);
+
+        newsGrid.innerHTML =
+          '<p class="news-error">Não foi possível carregar as notícias agora. Tente atualizar a página em alguns instantes.</p>';
+      }
+    }
+
+    function classificarNoticia(titulo) {
+      const texto = titulo.toLowerCase();
+
+      if (
+        texto.includes("selic") ||
+        texto.includes("juros") ||
+        texto.includes("copom")
+      ) {
+        return "Juros";
+      }
+
+      if (
+        texto.includes("ipca") ||
+        texto.includes("inflação") ||
+        texto.includes("preços")
+      ) {
+        return "Inflação";
+      }
+
+      if (
+        texto.includes("dólar") ||
+        texto.includes("câmbio") ||
+        texto.includes("bolsa")
+      ) {
+        return "Mercado";
+      }
+
+      if (
+        texto.includes("trabalho") ||
+        texto.includes("emprego") ||
+        texto.includes("renda")
+      ) {
+        return "Economia";
+      }
+
+      return "Economia";
+    }
+
+    document.addEventListener("DOMContentLoaded", carregarNoticias);
+  </script>
+</body>
+
+</html>
