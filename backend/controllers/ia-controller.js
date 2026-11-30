@@ -27,6 +27,7 @@ async function gerarDescricao(req, res) {
     Use exatamente os valores fornecidos.
     Não invente nem substitua valores.
     Não use Markdown, asteriscos ou formatação especial.
+    Lembre-se de usar acento correto e pontuação adequada.
     Retorne apenas texto simples, claro e objetivo.
     Coloque no máximo 3 parágrafos, cada um com no máximo 40 palavras.
     Não inclua informações de contato, links ou referências externas. A descrição deve ser clara, concisa e útil para o usuário. Não invente informações, apenas utilize os dados fornecidos.
