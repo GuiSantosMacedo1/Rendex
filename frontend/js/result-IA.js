@@ -65,7 +65,7 @@ async function gerarSituacao() {
   errorMessage.textContent = "";
 
   try {
-    const resposta = await fetch("/api/ia/gerar-descricao", {
+    const resposta = await fetch(`${window.RENDEX_API_BASE_URL}/api/ia/gerar-descricao`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
@@ -123,7 +123,7 @@ async function gerarRaioX() {
   mensagemErro.textContent = "";
 
   try {
-    const resposta = await fetch("/api/ia/perguntar", {
+    const resposta = await fetch(`${window.RENDEX_API_BASE_URL}/api/ia/perguntar`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
