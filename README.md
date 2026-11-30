@@ -52,7 +52,7 @@ Para executar o nosso site:
 ## Imagens das telas no Desktop
 
 ### Index
-![Print de tela da pagina index do Rendex](frontend/images/index-desktop.png)
+![Print de tela da pagina index do Rendex](frontend/images/index.png)
 
 ### Dashboard
 ![Print de tela da pagina dashboard do Rendex](frontend/images/Dashboard-desktop.png)
