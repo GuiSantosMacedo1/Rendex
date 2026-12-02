@@ -282,6 +282,8 @@ btnComparar.addEventListener("click", function () {
 
     const tbody = document.createElement("tbody");
 
+
+    let montanteMesFormatado = 0 ;
     for (let i = 1; i <= tempoMes; i++) {
       let jurosMes = montanteMes * taxaMensal;
 
@@ -302,7 +304,7 @@ btnComparar.addEventListener("click", function () {
         maximumFractionDigits: 2,
       }).format(jurosTotal);
 
-      let montanteMesFormatado = new Intl.NumberFormat("pt-BR", {
+      montanteMesFormatado = new Intl.NumberFormat("pt-BR", {
         minimumFractionDigits: 2,
         maximumFractionDigits: 2,
       }).format(montanteMes);
@@ -329,7 +331,7 @@ btnComparar.addEventListener("click", function () {
       tbody.appendChild(linha);
 
       if (i % 12 === 0) {
-        acumuladoComparar.push(montanteMesFormatado);
+        acumuladoComparar.push(montanteMes);
       }
     }
 
@@ -351,7 +353,7 @@ btnComparar.addEventListener("click", function () {
       }
     }
 
-    total.textContent = `R$ ${montante}, R$ ${acumuladoComparar[acumuladoComparar.length - 1]}`;
+    total.textContent = `R$ ${montante}, R$ ${montanteMesFormatado}`;
 
     graficoAtual = new Chart(ctx, {
       type: "bar", // No tipo 'bar', as barras de cada array aparecem lado a lado em cada ano
@@ -395,7 +397,13 @@ btnExcluir.addEventListener("click", function () {
     anos.push(`Anos ${i + 1}`);
   }
 
-  total.textContent = `R$ ${acumulado[acumulado.length - 1]}`;
+  let resultado = acumulado[acumulado.length - 1];
+  resultado = new Intl.NumberFormat("pt-BR", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2,
+      }).format(resultado);
+
+  total.textContent = `R$ ${resultado}`;
 
   graficoAtual = new Chart(ctx, {
     type: "bar",
