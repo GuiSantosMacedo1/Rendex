@@ -48,7 +48,7 @@ Para executar o nosso site:
 | Guilherme dos Santos Macedo | Scrum Master | [![LinkedIn](https://shields.io)](https://www.linkedin.com/in/guilherme-santos-macedo/) |
 | Gabriela Mari da Silva | Dev BackEnd | [![LinkedIn](https://shields.io)](https://www.linkedin.com/in/gabrielamaridasilva/) |
 | Luis Fernando Marcelo Tortosa | Dev FrontEnd | [![LinkedIn](https://shields.io)](https://www.linkedin.com/in/luisftortosa/) |
-| Kauã de Caires Santos Barros | Dev FrontEnd | [![LinkedIn](https://shields.io)](https://www.linkedin.com/in/kau%C3%A3-de-caires-06a1a5453/) |
+| Kauã de Caires Santos Barros | Dev FrontEnd | [![LinkedIn](https://shields.io)](https://www.linkedin.com/in/kauã-de-caires-06a1a5453/) |
 | Kauã Henrique dos Reis Silva | Dev FrontEnd | [![LinkedIn](https://shields.io)](https://www.linkedin.com/in/kauahenriquedosreisilva/) |
 | Samuel Souza David | Dev FrontEnd | [![LinkedIn](https://shields.io)](https://www.linkedin.com/in/samuel-sousa-david-90a74936a/) |
 | Isabela Nascimento dos Santos | UX/UI | [![LinkedIn](https://shields.io)](https://www.linkedin.com/in/isabela-nascimento-514a10414/) |
